@@ -25,9 +25,9 @@ require (
 	github.com/pkg/errors v0.9.1
 	github.com/sirupsen/logrus v1.7.0
 	github.com/spf13/cobra v0.0.7
-	github.com/stretchr/testify v1.6.1
-	golang.org/x/crypto v0.0.0-20200128174031-69ecbb4d6d5d
-	golang.org/x/sync v0.0.0-20190911185100-cd5d95a43a6e
-	google.golang.org/grpc v1.27.0 // indirect
+	github.com/stretchr/testify v1.8.3
+	golang.org/x/crypto v0.0.0-20211108221036-ceb1ce70b4fa
+	golang.org/x/sync v0.1.0
+	google.golang.org/grpc v1.56.3 // indirect
 	gotest.tools/v3 v3.0.3 // indirect
 )
